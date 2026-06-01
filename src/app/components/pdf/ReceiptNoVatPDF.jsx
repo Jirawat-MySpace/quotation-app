@@ -523,10 +523,10 @@ const QuotationPDF = ({ form, services = [], brand, model, remark, warranty = []
                     รถผู้ถือบัตรเกิดอุบัติเหตุทุกกรณี หรือ ความเสียหายที่เกิดจากความตั้งใจ เช่น ขูด, ขัด, กรีด, ลอก โดยบุคคลที่ไม่ใช่ช่างของศูนย์บริการ
                   </Text>
 
-                  <Text style={[styles.smallText, styles.bold, { marginTop: 1 }]}>ช่องทางการชำระเงิน:</Text>
+                  {/* <Text style={[styles.smallText, styles.bold, { marginTop: 1 }]}>ช่องทางการชำระเงิน:</Text>
                   <Text style={styles.smallText}>
                     ธนาคารกสิกรไทย เลขบัญชี 290-2-58522-5 ชื่อบัญชี กุลชรี คำสอนทา
-                  </Text>
+                  </Text> */}
                 </View>
               ) : (
                 <Text style={[styles.smallText, { color: '#666' }]}>

@@ -382,7 +382,7 @@ const ReceiptPDF = ({ form, services = [], brand, model, remark, warranty = [], 
           {/* ใบเสนอราคา ตรงกลาง */}
           <Image src="/logo.png" style={styles.companyLogo} />
           <View style={styles.docTitleContainer}>
-            <Text style={styles.docTitle}>ใบกำกับภาษี / ใบเสร็จรับเงิน</Text>
+            <Text style={styles.docTitle}>ใบกำกับภาษีอย่างย่อ / ใบเสร็จรับเงิน</Text>
           </View>
           {/* ข้อมูลบริษัท & เลขที่เอกสาร */}
           <View style={styles.companyInfoRow}>
@@ -552,10 +552,10 @@ const ReceiptPDF = ({ form, services = [], brand, model, remark, warranty = [], 
                     รถผู้ถือบัตรเกิดอุบัติเหตุทุกกรณี หรือ ความเสียหายที่เกิดจากความตั้งใจ เช่น ขูด, ขัด, กรีด, ลอก โดยบุคคลที่ไม่ใช่ช่างของศูนย์บริการ
                   </Text>
 
-                  <Text style={[styles.smallText, styles.bold, { marginTop: 1 }]}>ช่องทางการชำระเงิน:</Text>
+                  {/* <Text style={[styles.smallText, styles.bold, { marginTop: 1 }]}>ช่องทางการชำระเงิน:</Text>
                   <Text style={styles.smallText}>
                     ธนาคารกสิกรไทย เลขบัญชี 021-1-56415-6 ชื่อบัญชี บจก. ถึงแก่น อีลิท ชิลด์
-                  </Text>
+                  </Text> */}
                 </View>
               ) : (
                 <Text style={[styles.smallText, { color: '#666' }]}>
